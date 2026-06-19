@@ -3,7 +3,7 @@ backend:
     repository: demo-backend
     tag: "0.1.0"
     pullPolicy: IfNotPresent
-  replicas: 2
+  replicas: 4
   port: 8080
 
 postgres:
